@@ -1,0 +1,28 @@
+1
+00:00:00,375 --> 00:00:03,670
+Welcome to the timestamp test.
+
+2
+00:00:03,670 --> 00:00:06,144
+In this recording, each sentence is spoken clearly.
+
+3
+00:00:06,144 --> 00:00:09,423
+The program should capture the start time of every line.
+
+4
+00:00:09,423 --> 00:00:11,045
+When exported to subtitle formats,
+
+5
+00:00:11,045 --> 00:00:13,644
+the captions should appear at exactly the right moment.
+
+6
+00:00:13,644 --> 00:00:15,324
+If everything works correctly,
+
+7
+00:00:15,324 --> 00:00:18,324
+your synchronization tool is ready.
+

@@ -1,0 +1,11 @@
+Welcome to the timestamp test.
+
+In this recording, each sentence is spoken clearly.
+
+The program should capture the start time of every line.
+
+When exported to subtitle formats,
+the captions should appear at exactly the right moment.
+
+If everything works correctly,
+your synchronization tool is ready.

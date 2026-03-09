@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+*.pyc
+
+# PyCharm / IntelliJ related products
+.idea\
+*.ipr
+
+# Visual Studio Code
+.vscode\
+
